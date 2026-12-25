@@ -61,7 +61,7 @@ for name, t in THEMES.items():
     top = (height - art_h) / 2
     # shading in grey, then glasses, moustache and other features in white on top
     ink = open("ink.txt").read().rstrip("\n").split("\n")
-    for layer, color, weight in ((art, "#8b949e", "normal"), (ink, "#ffffff", "bold")):
+    for layer, color, weight in ((art, "#8b949e", "normal"), (ink, "#bcc5cf", "normal")):
         out.append(f'<g font-size="7" fill="{color}" font-weight="{weight}">')
         for i, line in enumerate(layer):
             line = escape(line.ljust(cols)).replace(" ", "&#160;")
