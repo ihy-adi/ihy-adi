@@ -10,7 +10,7 @@ CARD = [
     ("IDE", "IntelliJ, VS Code, Claude Code, Cursor"),
     None,
     ("Languages.Programming", "Java, Python, TypeScript, JS, C++"),
-    ("Languages.Backend", "Spring Boot, Node.js, REST, MySQL"),
+    ("Languages.Backend", "Spring Boot, Node.js, MySQL"),
     ("Languages.Cloud", "AWS, Docker, Jenkins, Dynatrace"),
     ("Languages.Real", "English, Hindi, Bahasa Indonesia"),
     None,
