@@ -26,7 +26,7 @@ CARD = [
     ("GitHub", "ihy-adi"),
     None,
     ("head", "GitHub Stats"),
-    ("Repos", "15"),
+    ("Repos", "16"),
     ("Stars", "2"),
 ]
 THEMES = {
